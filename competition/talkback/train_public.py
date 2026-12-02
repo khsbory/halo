@@ -58,7 +58,8 @@ def main():
                  'test':Dataset.from_list([{'messages':m} for m in validation])}).save_to_disk(str(data))
     cfg=json.loads(Path(__file__).with_name('sft-b42-recipe.json').read_bytes())
     cfg.update(model_name_or_path=model,dataset=str(data),output_dir=str(out/'ckpt'),seed=args.seed,data_seed=args.seed)
-    config=out/'sft.json'; config.write_text(json.dumps(cfg,indent=2),encoding='utf-8')
+    # Halo selects positional YAML parsing by suffix. JSON is valid YAML 1.2.
+    config=out/'sft.yaml'; config.write_text(json.dumps(cfg,indent=2),encoding='utf-8')
     env=dict(os.environ,CUDA_DEVICE_MAX_CONNECTIONS='1',PYTORCH_CUDA_ALLOC_CONF='expandable_segments:True',HF_HUB_DISABLE_IMPLICIT_TOKEN='1')
     subprocess.run([sys.executable,'-m','torch.distributed.run','--nnodes=1','--nproc_per_node=1',
                     '--master_addr=127.0.0.1','--master_port=29653','scripts/training/sft.py',str(config)],env=env,check=True)
