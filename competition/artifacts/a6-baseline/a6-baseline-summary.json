@@ -1,0 +1,70 @@
+{
+  "model": "google/gemma-4-26B-A4B-it",
+  "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+  "input_rows": 60,
+  "payload_sha256": "9e3b26efc178967d006ab4f59aa778b7fa3febd833a15bcf9c53d370f5599469",
+  "original": {
+    "n": 60,
+    "correct": 41,
+    "accuracy": 0.6833333333333333,
+    "unclear_correct": 21,
+    "unclear_count": 30,
+    "unclear_recall": 0.7,
+    "clear_false_alarms": 10,
+    "clear_count": 30,
+    "clear_false_alarm_rate": 0.3333333333333333,
+    "format_violations": 0
+  },
+  "evaluations": [
+    {
+      "metrics": {
+        "n": 60,
+        "correct": 41,
+        "accuracy": 0.6833333333333333,
+        "unclear_correct": 21,
+        "unclear_count": 30,
+        "unclear_recall": 0.7,
+        "clear_false_alarms": 10,
+        "clear_count": 30,
+        "clear_false_alarm_rate": 0.3333333333333333,
+        "format_violations": 0
+      },
+      "raw_changed_from_original": 0,
+      "elapsed_seconds": 58.101,
+      "decode_seconds": 9.261
+    },
+    {
+      "metrics": {
+        "n": 60,
+        "correct": 41,
+        "accuracy": 0.6833333333333333,
+        "unclear_correct": 21,
+        "unclear_count": 30,
+        "unclear_recall": 0.7,
+        "clear_false_alarms": 10,
+        "clear_count": 30,
+        "clear_false_alarm_rate": 0.3333333333333333,
+        "format_violations": 0
+      },
+      "raw_changed_from_original": 0,
+      "elapsed_seconds": 62.553,
+      "decode_seconds": 3.418
+    }
+  ],
+  "raw_changed_between_evals": 0,
+  "calls": 1,
+  "model_loads_for_pair": 1,
+  "accelerator": "H200",
+  "physical_cpu": [
+    1.0,
+    1.0
+  ],
+  "memory_mib": [
+    24576,
+    24576
+  ],
+  "timeout_seconds": 900,
+  "stopped_tasks": 0,
+  "actual_app_usage_usd": "0.11",
+  "cumulative_app_usage_usd": "0.13"
+}

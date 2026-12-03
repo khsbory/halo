@@ -18,10 +18,11 @@ result:
   value: 0.9722222222222222
   repeats: 3
   seed: 42
-  conditions: Half the synthetic test targets a previously observed weakness; no v3 human-adjudicated labels. One deterministic
-    zero-shot base measurement; three independently trained adapter seeds 42,43,44. No retraining replay or public re-evaluation
-    is included in the mean. Run the same evaluator without --adapter for the zero-shot base, and with --adapter-subfolder
-    b/43 or b/44 for the other B seeds.
+  conditions: Half the synthetic test targets a previously observed weakness; no v3 human-adjudicated labels. The original
+    deterministic zero-shot base evaluation and two follow-up evaluations each scored 41/60. The two follow-ups ran serially
+    after one model load in one H200 job, not as independent jobs or paired seed reruns. The adapter mean uses three independently
+    trained adapter seeds 42,43,44 and excludes retraining replay and public re-evaluation. Run the same evaluator without
+    --adapter for the zero-shot base and with --adapter-subfolder b/43 or b/44 for the other B seeds.
   points:
   - label: v3 B seed 42 versus zero-shot Gemma
     baseline: 0.6833333333333333
@@ -62,7 +63,8 @@ builds_on:
 - https://github.com/whitecircle/halo
 - https://huggingface.co/google/gemma-4-26B-A4B-it
 writeup: https://halo-korean-talkback-insights.lovable.app/
-artifacts: []
+artifacts:
+- competition/artifacts/a6-baseline
 agents:
 - name: Claude Code
   model: Opus 5.5

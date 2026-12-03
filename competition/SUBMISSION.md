@@ -4,7 +4,7 @@
 
 I fine-tuned `google/gemma-4-26B-A4B-it` with Halo completion-only SFT and LoRA to predict whether a Korean task and its TalkBack caption identify the needed action before activation. I used synthetic HTML controls and on-device captions, and kept evaluation rows out of training. AI agents helped develop the code.
 
-**Result.** Experiment A missed its prespecified target. B is a separate, targeted diagnostic follow-up. On its frozen diagnostic test, original adapters averaged **97.22%** exact-label accuracy across the training seeds, versus **68.33%** for the single measured zero-shot base run. This is not a three-repeat baseline. Half of the diagnostic test targets a previously observed weakness, and its labels have no human adjudication. A public-artifact evaluation reproduced the selected original adapter's outputs; clean-checkout retraining was not bitwise identical.
+**Result.** Experiment A missed its prespecified target. B is a separate, targeted diagnostic follow-up. On its frozen diagnostic test, original adapters averaged **97.22%** exact-label accuracy across the training seeds, versus **68.33%** for the zero-shot base across the original evaluation and two serial follow-ups in one additional job. These were not independent paired jobs. Half of the diagnostic test targets a previously observed weakness, and its labels have no human adjudication. A public-artifact evaluation reproduced the selected original adapter's outputs; clean-checkout retraining was not bitwise identical.
 
 **Reproduce.** In the Halo environment on an H200, run the `run.command` in [submission.yaml](submission.yaml) from the repository root:
 

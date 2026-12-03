@@ -1,0 +1,8 @@
+Selected events from the H200 follow-up execution log (KST; internal identifiers omitted).
+2026-12-04 01:11:47+09:00 A6_RETRY_3_BODY_ENTERED
+2026-12-04 01:11:49+09:00 A6 durable start 1
+2026-12-04 01:11:51+09:00 A6_RETRY_3_MODEL_LOAD
+2026-12-04 01:12:46+09:00 A6 durable eval 1 committed: 60 rows
+2026-12-04 01:12:50+09:00 A6 durable eval 2 committed: 60 rows
+
+Results: see a6-baseline-summary.json and a6-row-level-comparison.jsonl.
