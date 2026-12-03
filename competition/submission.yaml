@@ -72,7 +72,8 @@ agents:
   model: gpt-6.2-sol
 notes: The chosen checkpoint is the original B seed 42. A missed its prespecified target. The v3 data combine synthetic fixtures,
   on-device TalkBack captions, and fixture design–Claude adjudication agreement. The published training command is a portable
-  wrapper of the original recipe; input preparation was verified, not an additional retraining run.
+  wrapper of the original recipe; input preparation was verified, not an additional retraining run. The participant acknowledgment
+  is recorded in competition/SUBMISSION.md.
 limitations: Synthetic Korean captions, not an accessibility or operability certification. No v3 human adjudication. A separate
   retraining replay changed nine outputs; evaluating the published original B seed 42 reproduced all 260 raw outputs.
 extra:

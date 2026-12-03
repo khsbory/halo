@@ -23,6 +23,8 @@ Omit `--adapter` for the zero-shot base; see the [manifest](submission.yaml) for
 
 ## Acknowledgment
 
-GitHub handle: `khsbory`.
+GitHub handle: khsbory
 
-Participant confirmation date:
+Date: 2026-12-04
+
+I confirm my acceptance into Halo and that I read the Terms and branch README, understand the December 10, 23:59 CET cutoff and that later GitHub or Hugging Face pushes do not count, installed the recording app on the selected private repository and understand its approximately 30-minute no-reply logging, and understand that the final public fork with both submission files constitutes the entry and that both public code and a public writeup are required for a prize.
