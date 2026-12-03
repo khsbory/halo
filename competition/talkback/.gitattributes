@@ -1,0 +1,6 @@
+# Hash inputs as bytes, including exact line endings.
+*.json -text
+*.jsonl -text
+*.txt -text
+*.html -text
+*.py text eol=lf

@@ -1,0 +1,70 @@
+{
+  "manifests": {
+    "tb-01.json": "b56c55a5cb22fc63da7a50e9c22393cbc8937a307073ed3f429cd0a7343ad337",
+    "tb-02.json": "bfebe3daeab69d4702b7cc71acaf2e2332cb02f44ba8923fbb9d313c58a71410",
+    "tb-03.json": "1e902db12ca464739d21465a3e33c2e797838c55dd078c86d49c0aa8ca6fe31c",
+    "tb-04.json": "aec0890c32b08259a78ae8299bb0e44800422f2dc6f2a5bd96d6b011a8dfd12a",
+    "tb-05.json": "4e035b6e54b85b721b3905980686e2ea3e91b71494a4365c25e5c23f71e15bac",
+    "tb-06.json": "61c9232c880c53de43f19258859c7560cfdb5197d03806bdb5561b0024844c5e",
+    "tb-07.json": "f79fc69f87f3fb4d78dbd3403787861c086daa9f7275d063f551fdd877e54945",
+    "tb-08.json": "fb4b6ef93591d1b96700f77ab13b3fccdf296f914a225fd026c2c4e71adf55f3",
+    "tb-09.json": "78f5fe05061accd25e872e626a99b161581787d57964ee5bad4c9cd69ea3dfa3",
+    "tb-10.json": "b6262a887e19f961bd24302fdb6ba55255909a63d8c9c0aac573972ff0d7cf54",
+    "tb-11.json": "cb73f16cc2d6e29a8a49a770f9463f650002b5fbac605578f715fbf78bfc7479",
+    "tb-12.json": "fc6c1380e2cf77aecbc602a9f0cf124677a5a1b4e48c393373b4f316683dd2e3",
+    "tb-13.json": "fe8a938c991a8510087ab490b1e49fdf9ef64ee21b4bafca6dc2acb9cb88d9db",
+    "tb-14.json": "f5fbf89f042034c9fa34115ed786548b28caed6f19a840e81bc05014bd6bdc31",
+    "tb-15.json": "b9fed355f91683ba825be9de7682e4f68d7690146f1982ed7c78f516a95b489c",
+    "tb-16.json": "de2dfad39185dce912e100df4c23167a7e60e33219c4c5e665b3af4a628b5412",
+    "tb-17.json": "384a885026ef97757eee63ecba1a767723beb9605b784d1b2092b0a2b5ce0574",
+    "tb-18.json": "7d61fcc16914c82a3950cda2132f805c019460330372f68948867fcd13a8d8c8",
+    "tb-19.json": "abd1fc4a30319d9475060b3a2a8e0d69185b48193983c19c18314cd9b6059d0a",
+    "tb-20.json": "c1ebd59c5e25f56ec3ffb1757446a24cb4a05e650b00f28bef77ab518f9ca345",
+    "tb-21.json": "d7f7936050ddd45fea2dc9d7df2dd80aa18f1ed03c135ac2442855e6dfb3265f",
+    "tb-22.json": "00b74e3aa9b3ca15bf7c57a606a88e80f5776ff79a9364b463af19cd55b0e11c",
+    "tb-23.json": "94694ddeab1d08edccaf9e92db67be0aa3d242ee31f9fb97fc6afe9a8e2f6dfd",
+    "tb-24.json": "3210e10569cc4e141e7f35f354b022439fbd757064f38256062d6248da94e208",
+    "tb-25.json": "b190cf4f147496e777664983ed1dcafed976fb24da218200f77f8a7977119b15",
+    "tb-26.json": "63c4987ab0f3b3532a1ad4ba2b6ac8603536da44a2f64c78a9996e586ff77239",
+    "tb-27.json": "f5528c0d48b80794553a2f69939045447efae184a31ec7fb7e13ed8ca1de345a",
+    "tb-28.json": "02dd90f91997487ca28790c04838965ff077db727fb3d1d360c4b4e780f444e2",
+    "tb-29.json": "97e87d65fe3c7fb5c69549ead4bdd67ec57ffe3c804a0525eee6b2746775b525",
+    "tb-30.json": "8d4a8f023d71957b3a841ba56d158b6875bd1042824fe18a3d2306ffb21282eb"
+  },
+  "inputs": {
+    "captures/utterances.jsonl": "7efffdc092bba10094c901153ab36a25c27d87b384f90376b0daae28184e29f0",
+    "second_judge_claude.jsonl": "d910d750b1c5ab950e7e343a1b6665cbaeb1181482788237869fe0e5964eae8e",
+    "human_adjudication.jsonl": "986d6344262bedfb4ead08b2c614b0f1bc3a839eafc8dbd46de10f5159d2fec8"
+  },
+  "files": {
+    "train.jsonl": "42bb8c31b76f5088f836be3fc17e725110724d83f39e53fc064f974139fe6f8e",
+    "val.jsonl": "686c3952eb4a9ac98990ce50548090b15bea507e90d577659746cf5de1880424",
+    "test.jsonl": "1456bfe1a6fd314beb38bdae188c967b952581ed91266fc894e5112011c97456",
+    "prompt.txt": "1a4476a8f408bdafdbfaeecef1aac065e9970e979fafb7b944872db738e5a1ad",
+    "few-shot.jsonl": "2e752491f1275b86292f9abcae3b3849df33c08722047939086c840d8d15c0b3"
+  },
+  "split_labels": {
+    "train": {
+      "명확": 101,
+      "불명확": 98
+    },
+    "val": {
+      "명확": 20,
+      "불명확": 20
+    },
+    "test": {
+      "명확": 50,
+      "불명확": 50
+    }
+  },
+  "excluded": [
+    "tb-16-05"
+  ],
+  "few_shot_ids": [
+    "tb-01-01",
+    "tb-02-01",
+    "tb-03-03",
+    "tb-04-01"
+  ],
+  "manifests_combined_sha256": "d1c3e0dad28c560a298018294c48f844bb957b6999acae0cb42c2e032d2c87dd"
+}

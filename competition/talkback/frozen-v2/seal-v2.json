@@ -1,0 +1,116 @@
+{
+  "agreement": {
+    "agree": 229,
+    "disagree": 11
+  },
+  "version": 2,
+  "split_counts": {
+    "train": 120,
+    "val": 20,
+    "test": 100
+  },
+  "split_labels": {
+    "train": {
+      "명확": 65,
+      "불명확": 55
+    },
+    "val": {
+      "명확": 10,
+      "불명확": 10
+    },
+    "test": {
+      "명확": 53,
+      "불명확": 47
+    }
+  },
+  "split_label_sources": {
+    "train": {
+      "design+claude": 112,
+      "human": 8
+    },
+    "val": {
+      "design+claude": 20
+    },
+    "test": {
+      "design+claude": 97,
+      "human": 3
+    }
+  },
+  "capture_rows": 240,
+  "files": {
+    "train.jsonl": "3d6442f1e1a5e404cfde3695b5a2659bb04f213979120793b1bff88488cd665c",
+    "val.jsonl": "ccd31ee4b2502d04819bd4d0e2a369070e8eec3fc436bcb1da0a2463fe45c62d",
+    "test.jsonl": "fe8fd3fe97ff89d3e23965b60252829c8e80a10be81a9cf455c5916a2c26942a"
+  },
+  "inputs": {
+    "captures/utterances-v2.jsonl": "77360848bd6d5922a02efef8c385008877e28ef17b8d63de6e022b3db41e602d",
+    "second_judge_claude_v2.jsonl": "20ac41452c6b86b6bf9d0360d8e066cac6ca84dd8c624f68c874d60046b6e4c3",
+    "human_adjudication_v2.jsonl": "299ad8b707e650f81734340b80d330b8f01e1e875aa165105cbd2b7c45fc009c",
+    "v2_train.txt": "04fa024b6a6cfbffad31b27c79828e92b9f825626f3202331f4936510181ba1f",
+    "v2_test.txt": "599b9a55a784eb49d0d4a41c50f23b9d620c23efec4122fee49e4eed3bf70fa6",
+    "pages-v2/tb-31.html": "7a3aa4e847c5288f363ca2ac53eca2e7b79578849900bf751dbaa9acafcca29c",
+    "manifests-v2/tb-31.json": "27db3f614cfb71f358a166de123edab8bf49318ccd5a2bbfe986588fe29f9d83",
+    "pages-v2/tb-32.html": "7b8973f849146ed5d57d51b67c938e82b06910598c397fae89aca6d689d599b0",
+    "manifests-v2/tb-32.json": "9f3a8d1b84164ebdfaf9115975fe12c039a61fbe9316450afacf97afc7345ad2",
+    "pages-v2/tb-33.html": "06a91accaee93fd61045f232b63601caf9428991789d991e1408392861fb48ef",
+    "manifests-v2/tb-33.json": "e8cd4d8c0959d628caabf991a6016d2ef18fb08c3f4f252475155e8e2f260a86",
+    "pages-v2/tb-34.html": "f6d8c78d5c051a578e16e461a6dff820346b5dec837ea9454843b6e685215b4c",
+    "manifests-v2/tb-34.json": "1d62846ac5cbdaf1c1438b97dbb895ac5e63dcb0e7334bc7cf77111d7c14bcf7",
+    "pages-v2/tb-35.html": "03de275e7646ac0dcb797ff986c9c2643edc32c0c24d8763e49e28368b6d74ab",
+    "manifests-v2/tb-35.json": "f7d1378339b106d338209809feabb4ef7476aa138806c6177c143ffaacbbc597",
+    "pages-v2/tb-36.html": "20c5d720d71e738d0e8b7756af814a150efd4862c011851c18538209b63a509f",
+    "manifests-v2/tb-36.json": "ded542c03bd577c580df7d9b21e0028c31ed44a0087b8abef5c759e7fa54bf2b",
+    "pages-v2/tb-37.html": "7f094c16aecba4247bc2d8338c4ea48d09b786a2bee94ecfaaedb0cecf9cfaf2",
+    "manifests-v2/tb-37.json": "2cd780b21f61ae5f23f38ba248869ad0e7f6826c625af0123f62d46f5ab44d3f",
+    "pages-v2/tb-38.html": "098d68ff7851725a905591c8823ffe5a5797f3d22d0d8441c2af439e72b9abd2",
+    "manifests-v2/tb-38.json": "9b9a28746a78083344a6f2c8fd92cfa7cfd3a14087a5d8ef556639b6e34cf829",
+    "pages-v2/tb-39.html": "392eff81db292858ecc44c3361b5cadcac6f276b92955b41534baa04be6409dc",
+    "manifests-v2/tb-39.json": "b8ff8d526396cbef2d8c369f9ca274ac2c2f55052af5dc363e93cc1a40d5e259",
+    "pages-v2/tb-40.html": "7c79a45980321360d296a6c944a32da2941ef799e7b393875cd54beb535769db",
+    "manifests-v2/tb-40.json": "73852444c63a90ad26c9dfff6babe69be83876188584d1cfa16d7757996f6dad",
+    "pages-v2/tb-41.html": "8cf52a8b8a2d30c0f6f1f88fd739446cd1091cda68441aeab4d1a6b8eb44eb45",
+    "manifests-v2/tb-41.json": "a058b142d9db93553cccdecab26016540fb3290756baedcc848ec3844f29358c",
+    "pages-v2/tb-42.html": "7882b2554f3837b3e04cb288b950c7afe16d0268544aa1f9e518a9781f417e31",
+    "manifests-v2/tb-42.json": "7816a63bc5e80a81118d26ae1cc33c79f59948aae8b43a1bafb29ab0d9a9f37e",
+    "pages-v2/tb-43.html": "0653b5c46bbd63954644f7337a357ad90ee47fcbc221c4ae29b02751e530b189",
+    "manifests-v2/tb-43.json": "e0084d6e3692cea8b4417508aad2ccd7cdcb5772db3d9b8e13831cef802c41cf",
+    "pages-v2/tb-44.html": "7c9f77b7b2c232f30799244a7ec061ffb84602840b7cb0f98124845aaa575cb0",
+    "manifests-v2/tb-44.json": "9afc62ef014a745158a76af4772ec31d44a5e0f50e2aaeb8e66f3dec455cd3f6",
+    "pages-v2/tb-45.html": "974fda81e5ac7cf19e27507b3088953b87efe159f450fcf61dd306db4d505aa8",
+    "manifests-v2/tb-45.json": "fd4e0207a2d198305cbc09495aa19ef3e973669cdcd558b054259791cc4229c4",
+    "pages-v2/tb-46.html": "5f8eb3bd0d02a2e5a48028c65f7898ddae02e3d129c413e30d1a731fd4cf359a",
+    "manifests-v2/tb-46.json": "eb78716ba651ebc3eabbb48d09cab8ed63d59663e2e54b0dff6a581f0a8dbd8a",
+    "pages-v2/tb-47.html": "ce406b50091bc175ca9b3dfcde021f58e8162c8278e5f1eadbdb185e1dbdf108",
+    "manifests-v2/tb-47.json": "f672df138488e01ec36e3b3ec92c11ce8a939e158e24d8d9993f73f52d32d6c0",
+    "pages-v2/tb-48.html": "8a0b86b5c947a895bdef21684323abc092769e281aef295f65cab4f5bff91321",
+    "manifests-v2/tb-48.json": "57bf09249ef3db104d7ca4f0a9688bf33d9c54d068edc16aeb9ec864de70e92f",
+    "pages-v2/tb-49.html": "7b269ddf139b66cf41e47089a78057af825351b0f7772fa49b654e3a4db2dadd",
+    "manifests-v2/tb-49.json": "b8435becd1cecdbe5f489806df22a6a8859ce0e6a65b5d614a2baba10162fb2e",
+    "pages-v2/tb-50.html": "fe2f738d531cab968e4645f906bde8603fc7d6c4b4483923141fab3f6d79be66",
+    "manifests-v2/tb-50.json": "426e316dfac95a8e97603d06700728c6d6bf44d714d68754ff4f507170a8a724",
+    "few8-v2.json": "7b97b7f7615921b9cf9d210b8af456c8b4750142a12bdd161f25e1d47da01b2a",
+    "frozen-v1/prompt.txt": "1a4476a8f408bdafdbfaeecef1aac065e9970e979fafb7b944872db738e5a1ad"
+  },
+  "frozen_v1": {
+    "train.jsonl": "42bb8c31b76f5088f836be3fc17e725110724d83f39e53fc064f974139fe6f8e",
+    "val.jsonl": "686c3952eb4a9ac98990ce50548090b15bea507e90d577659746cf5de1880424",
+    "test.jsonl": "1456bfe1a6fd314beb38bdae188c967b952581ed91266fc894e5112011c97456",
+    "prompt.txt": "1a4476a8f408bdafdbfaeecef1aac065e9970e979fafb7b944872db738e5a1ad",
+    "few-shot.jsonl": "2e752491f1275b86292f9abcae3b3849df33c08722047939086c840d8d15c0b3",
+    "seal.json": "0655c7a879051989fe3743eab6ad2e9c5d3a4b1551c08cbce1328ccc0aca285d"
+  },
+  "few_shot_ids": [
+    "tb-32-03",
+    "tb-37-06",
+    "tb-37-01",
+    "tb-37-05",
+    "tb-40-10",
+    "tb-39-08",
+    "tb-31-09",
+    "tb-40-05"
+  ],
+  "few_shot_final_labels": {
+    "명확": 5,
+    "불명확": 3
+  }
+}

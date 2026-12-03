@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import urlopen
@@ -82,16 +83,43 @@ def infer(base, adapter, messages):
     return result
 
 
+def save_result(path, result):
+    temp = None
+    try:
+        # Write beside the destination so replacement stays on the same filesystem.
+        with NamedTemporaryFile(mode='w', encoding='utf-8', newline='\n', dir=path.parent,
+                                prefix=f'.{path.name}.', delete=False) as stream:
+            temp = Path(stream.name)
+            json.dump(result, stream, ensure_ascii=False, indent=2)
+            stream.write('\n')
+        temp.replace(path)
+    finally:
+        if temp is not None:
+            temp.unlink(missing_ok=True)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--dataset', required=True, type=hub_path, metavar='OWNER/DATASET@COMMIT')
     ap.add_argument('--adapter', type=hub_path, metavar='OWNER/MODEL@COMMIT', help='omit for zero-shot Gemma')
     ap.add_argument('--adapter-subfolder', choices=['a/42','a/43','a/44','b/43','b/44'], default=None)
     ap.add_argument('--preflight', action='store_true', help='check public Hub metadata and required paths; no GPU')
-    ap.add_argument('--out', type=Path, help='new JSON output path for full evaluation')
+    ap.add_argument('--out', type=Path, help='JSON output outside the checkout; replaces an existing file')
     args = ap.parse_args(argv)
     if not args.preflight and args.out is None:
         ap.error('--out is required for inference')
+    output = None
+    if args.out is not None:
+        try:
+            output = args.out.resolve()
+            if output.is_relative_to(Path(__file__).resolve().parents[2]):
+                ap.error('--out must be outside the checkout')
+            if args.out.is_symlink() or (output.exists() and not output.is_file()):
+                ap.error('--out must name a regular file (not a symlink)')
+            if not output.parent.is_dir():
+                ap.error('--out parent directory must exist')
+        except (OSError, RuntimeError) as exc:
+            ap.error(f'invalid --out: {exc}')
     if args.adapter_subfolder and args.adapter is None:
         ap.error('--adapter-subfolder requires --adapter')
     paths = ['frozen-v1/prompt.txt', *(f'frozen-{v}/test.jsonl' for v in FROZEN)]
@@ -122,10 +150,8 @@ def main(argv=None):
         result = {v:{'metrics':summarize(rows[v], out[v])[0],
                       'predictions':[{'id':row['id'], 'raw_output':raw} for row,raw in zip(rows[v],out[v],strict=True)]}
                   for v in FROZEN}
-        with args.out.open('x', encoding='utf-8') as f:
-            json.dump(result, f, ensure_ascii=False, indent=2)
-            f.write('\n')
-    except ValueError as exc:
+        save_result(output, result)
+    except (OSError, ValueError) as exc:
         ap.exit(1, f'judge_eval: {exc}\n')
 
 

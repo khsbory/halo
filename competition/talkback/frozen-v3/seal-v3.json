@@ -1,0 +1,104 @@
+{
+  "agreement": {
+    "agree": 100,
+    "disagree": 0
+  },
+  "version": 3,
+  "capture_rows": 100,
+  "split_counts": {
+    "train": 40,
+    "test": 60
+  },
+  "split_labels": {
+    "train": {
+      "명확": 20,
+      "불명확": 20
+    },
+    "test": {
+      "명확": 30,
+      "불명확": 30
+    }
+  },
+  "split_label_sources": {
+    "train": {
+      "design+claude": 40
+    },
+    "test": {
+      "design+claude": 60
+    }
+  },
+  "split_categories": {
+    "train": {
+      "toggle_state": 40
+    },
+    "test": {
+      "toggle_state": 30,
+      "near_miss": 20,
+      "wording": 10
+    }
+  },
+  "capture_method": "talkback_caption",
+  "human_adjudications": 0,
+  "files": {
+    "train.jsonl": "3ef47331a5a99d1e55d3ab8a32a45ac95e5fee18c7b9e18f7a56cdb54f6ef1c9",
+    "test.jsonl": "c4fdbedd9b60fc5b2942eb7d0cf30f9691e6478d1639ef8f53da74c313de631b"
+  },
+  "inputs": {
+    "captures/utterances-v3.jsonl": "c79145c49445eed9fdfac4bd8811757b18c698944cfda7e265e658b3c64ca9e3",
+    "second_judge_claude_v3.jsonl": "4c7ca366e162b5cd3d8f4a2a7402634bfef71074dbcbbf74cec1b588f7e77810",
+    "v3_source.txt": "f7f0e6b0bb6995b342688fdd19303909446d082617a354a265ff558d17efe93f",
+    "manifests-v2/tb-31.json": "27db3f614cfb71f358a166de123edab8bf49318ccd5a2bbfe986588fe29f9d83",
+    "manifests-v2/tb-32.json": "9f3a8d1b84164ebdfaf9115975fe12c039a61fbe9316450afacf97afc7345ad2",
+    "manifests-v2/tb-33.json": "e8cd4d8c0959d628caabf991a6016d2ef18fb08c3f4f252475155e8e2f260a86",
+    "manifests-v2/tb-34.json": "1d62846ac5cbdaf1c1438b97dbb895ac5e63dcb0e7334bc7cf77111d7c14bcf7",
+    "manifests-v2/tb-35.json": "f7d1378339b106d338209809feabb4ef7476aa138806c6177c143ffaacbbc597",
+    "manifests-v2/tb-36.json": "ded542c03bd577c580df7d9b21e0028c31ed44a0087b8abef5c759e7fa54bf2b",
+    "manifests-v2/tb-37.json": "2cd780b21f61ae5f23f38ba248869ad0e7f6826c625af0123f62d46f5ab44d3f",
+    "manifests-v2/tb-38.json": "9b9a28746a78083344a6f2c8fd92cfa7cfd3a14087a5d8ef556639b6e34cf829",
+    "manifests-v2/tb-39.json": "b8ff8d526396cbef2d8c369f9ca274ac2c2f55052af5dc363e93cc1a40d5e259",
+    "manifests-v2/tb-40.json": "73852444c63a90ad26c9dfff6babe69be83876188584d1cfa16d7757996f6dad",
+    "manifests-v2/tb-41.json": "a058b142d9db93553cccdecab26016540fb3290756baedcc848ec3844f29358c",
+    "manifests-v2/tb-42.json": "7816a63bc5e80a81118d26ae1cc33c79f59948aae8b43a1bafb29ab0d9a9f37e",
+    "manifests-v2/tb-43.json": "e0084d6e3692cea8b4417508aad2ccd7cdcb5772db3d9b8e13831cef802c41cf",
+    "manifests-v2/tb-44.json": "9afc62ef014a745158a76af4772ec31d44a5e0f50e2aaeb8e66f3dec455cd3f6",
+    "manifests-v2/tb-45.json": "fd4e0207a2d198305cbc09495aa19ef3e973669cdcd558b054259791cc4229c4",
+    "manifests-v2/tb-46.json": "eb78716ba651ebc3eabbb48d09cab8ed63d59663e2e54b0dff6a581f0a8dbd8a",
+    "manifests-v2/tb-47.json": "f672df138488e01ec36e3b3ec92c11ce8a939e158e24d8d9993f73f52d32d6c0",
+    "manifests-v2/tb-48.json": "57bf09249ef3db104d7ca4f0a9688bf33d9c54d068edc16aeb9ec864de70e92f",
+    "manifests-v2/tb-49.json": "b8435becd1cecdbe5f489806df22a6a8859ce0e6a65b5d614a2baba10162fb2e",
+    "manifests-v2/tb-50.json": "426e316dfac95a8e97603d06700728c6d6bf44d714d68754ff4f507170a8a724",
+    "pages-v3/tb-51.html": "42904625ab461cbaf22468cbe752a1099499304d8d6d67790bf654058b7699c6",
+    "manifests-v3/tb-51.json": "709de454743d17f544cac881d56f222650384cb59a53071bcee2f80077d0cbd6",
+    "pages-v3/tb-52.html": "82d753a58f0257036a0ae7a1c6a0472e736b4f1a99e4e1f315f0a60662bf577d",
+    "manifests-v3/tb-52.json": "55372222ff35f7201793f7fb9538d1b9f9135b51ba0c48fb96d26ef0ff4e1bba",
+    "pages-v3/tb-53.html": "a651b31072a98b928931c145a5910f862e8cd7134bc7053ce0ec45a62e6b0fdc",
+    "manifests-v3/tb-53.json": "815bef634e15f3ea259d07f18f242b375b9b76853bda20d38ddfb6786b1614e4",
+    "pages-v3/tb-54.html": "cd21ce051e8cd2db192c6b3444e3b3aa5d244b6ba6275c9c453ce9041f1893ad",
+    "manifests-v3/tb-54.json": "46134a7210322573bad9d7da3b01b5761dc87c2f1bc37e0391edae0a3df9c2b4",
+    "pages-v3/tb-55.html": "57e24fd72179e76447e7028ae0888cca09542b59e0162fb442333f65caa17a78",
+    "manifests-v3/tb-55.json": "0c73647b5d9dae9f20cc459645ffd21b04940d5dd0f7176ca2c7317e54bb850a",
+    "pages-v3/tb-56.html": "226cd05badb2b7b681a1c056858799bddb88708094b2bde9b690826f9693a2b9",
+    "manifests-v3/tb-56.json": "874e5ea065498753432cb765bcadb3291da1fc729e71f7f9bb5c1033614f26ea",
+    "pages-v3/tb-57.html": "79da92e20bb74bfa22a46a2b37a9e32175a0f7c1f3bf698f45a11e8549e83af4",
+    "manifests-v3/tb-57.json": "1959e0aea96c333b80914a456b262d95100eae36064ea74cfe0a086b191fb55f",
+    "pages-v3/tb-58.html": "7a54fac293d14b62854a14bf5b8a6f88b43b14d1b8ed575d0f7ac475fe745687",
+    "manifests-v3/tb-58.json": "420bee202a8ef6adde5b218227a73f1cadddbfb9b5edfcf230af66fe4858c4f9",
+    "design-lock-v3.json": "81477117992bfcb9b0c94b45d5d7fcec192c8b3f784a3d91b1767209af40d0fd"
+  },
+  "predecessors": {
+    "frozen-v1": {
+      "train.jsonl": "42bb8c31b76f5088f836be3fc17e725110724d83f39e53fc064f974139fe6f8e",
+      "val.jsonl": "686c3952eb4a9ac98990ce50548090b15bea507e90d577659746cf5de1880424",
+      "test.jsonl": "1456bfe1a6fd314beb38bdae188c967b952581ed91266fc894e5112011c97456",
+      "prompt.txt": "1a4476a8f408bdafdbfaeecef1aac065e9970e979fafb7b944872db738e5a1ad",
+      "few-shot.jsonl": "2e752491f1275b86292f9abcae3b3849df33c08722047939086c840d8d15c0b3",
+      "seal.json": "0655c7a879051989fe3743eab6ad2e9c5d3a4b1551c08cbce1328ccc0aca285d"
+    },
+    "frozen-v2": {
+      "train.jsonl": "3d6442f1e1a5e404cfde3695b5a2659bb04f213979120793b1bff88488cd665c",
+      "val.jsonl": "ccd31ee4b2502d04819bd4d0e2a369070e8eec3fc436bcb1da0a2463fe45c62d",
+      "test.jsonl": "fe8fd3fe97ff89d3e23965b60252829c8e80a10be81a9cf455c5916a2c26942a",
+      "seal-v2.json": "cbbb39c842e6515698dfdfa1736fc0c375df2fe4584e502107e5dd68801619c2"
+    }
+  }
+}
