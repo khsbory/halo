@@ -5,8 +5,8 @@ title: Korean TalkBack control clarity with Halo Gemma LoRA
 description: A missed the prespecified gate. B is a separate targeted diagnostic follow-up on Korean TalkBack captions.
 base_commit: a7d02b5d56f41fd53ab51a26f8fa7770c5405388
 run:
-  command: python -B competition/talkback/judge_eval.py --dataset khsruru/halo-korean-talkback@9d8587cc4c698eedace80324bab96af508d053c5
-    --adapter khsruru/halo-gemma-korean-talkback@11d91438203b6af17b6d9f67ef6ba84d0a8297ec --out b42-eval.json
+  command: python -B competition/talkback/judge_eval.py --dataset khsruru/halo-korean-talkback@b69765da4d1746d771876502c9e4e954cf636ced
+    --adapter khsruru/halo-gemma-korean-talkback@a2e72926010ca17680e12cd53c9fe21edca560da --out /tmp/halo-talkback-b42-eval.json
   config: competition/talkback/sft-b42-recipe.json
   gpus: 1
   hardware: H200
@@ -39,16 +39,18 @@ optimization:
   dataset_reason: ''
   post: ''
 finetune:
-  checkpoint: https://huggingface.co/khsruru/halo-gemma-korean-talkback/tree/11d91438203b6af17b6d9f67ef6ba84d0a8297ec
+  checkpoint: https://huggingface.co/khsruru/halo-gemma-korean-talkback/tree/a2e72926010ca17680e12cd53c9fe21edca560da
   recipe: competition/talkback/sft-b42-recipe.json
-  command: python -B competition/talkback/train_public.py --dataset khsruru/halo-korean-talkback@9d8587cc4c698eedace80324bab96af508d053c5
+  command: python -B competition/talkback/train_public.py --dataset khsruru/halo-korean-talkback@b69765da4d1746d771876502c9e4e954cf636ced
     --seed 42 --output halo-b42-retrain --train
-  dataset: https://huggingface.co/datasets/khsruru/halo-korean-talkback/tree/9d8587cc4c698eedace80324bab96af508d053c5
-  dataset_code: competition/talkback/train_public.py
-  generated_with: []
-  eval_command: python -B competition/talkback/judge_eval.py --dataset khsruru/halo-korean-talkback@9d8587cc4c698eedace80324bab96af508d053c5
-    --adapter khsruru/halo-gemma-korean-talkback@11d91438203b6af17b6d9f67ef6ba84d0a8297ec --out b42-eval.json
-  eval_data: https://huggingface.co/datasets/khsruru/halo-korean-talkback/tree/9d8587cc4c698eedace80324bab96af508d053c5
+  dataset: https://huggingface.co/datasets/khsruru/halo-korean-talkback/tree/b69765da4d1746d771876502c9e4e954cf636ced
+  dataset_code: competition/talkback
+  generated_with:
+  - 'OpenAI Codex: gpt-6.2-sol'
+  - 'Claude Code: Claude Opus 5.5'
+  eval_command: python -B competition/talkback/judge_eval.py --dataset khsruru/halo-korean-talkback@b69765da4d1746d771876502c9e4e954cf636ced
+    --adapter khsruru/halo-gemma-korean-talkback@a2e72926010ca17680e12cd53c9fe21edca560da --out /tmp/halo-talkback-b42-eval.json
+  eval_data: https://huggingface.co/datasets/khsruru/halo-korean-talkback/tree/b69765da4d1746d771876502c9e4e954cf636ced
   post: https://x.com/khsruru/status/2128272687999091025
 partner:
   used: ''
@@ -65,7 +67,7 @@ agents:
 - name: Claude Code
   model: Opus 5.5
 - name: Hermes Agent
-  model: GPT
+  model: gpt-6.2-sol
 notes: The chosen checkpoint is the original B seed 42. A missed its prespecified target. The v3 data combine synthetic fixtures,
   on-device TalkBack captions, and fixture design–Claude adjudication agreement. The published training command is a portable
   wrapper of the original recipe; input preparation was verified, not an additional retraining run.
