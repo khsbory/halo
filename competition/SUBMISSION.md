@@ -23,4 +23,6 @@ Omit `--adapter` for the zero-shot base; see the [manifest](submission.yaml) for
 
 ## Acknowledgment
 
-GitHub handle: `khsbory`. Participant confirmation date: pending verification; do not publish this draft as final.
+GitHub handle: `khsbory`.
+
+Participant confirmation date:
